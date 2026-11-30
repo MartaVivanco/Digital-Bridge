@@ -2,9 +2,9 @@
 
 **Helping families navigate school technology**
 
-A bilingual technology help center for families, piloted in Smithville, Texas.
+A bilingual technology help center for families, piloted in Central, Texas.
 
-Per Scholas Capstone Project — AI-Enabled IT Support
+Personal Project
 
 ---
 
