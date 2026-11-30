@@ -2,9 +2,7 @@
 
 **Helping families navigate school technology**
 
-A bilingual technology help center for families, piloted in Central Texas.
-
-Personal Project
+A bilingual technology help center for families, piloted with families in Central Texas.
 
 ---
 
@@ -18,7 +16,7 @@ Digital Bridge closes that gap with clear, step-by-step bilingual guides and one
 
 ## Pilot
 
-- **First pilot location:** Smithville, Texas
+- **First pilot:** Families in Central Texas communities
 - **Audience:** Parents, guardians, and families with students in elementary, middle, and high school
 - **Languages:** English and Spanish, in plain, easy-to-follow language
 - **Format:** Step-by-step guides plus one-to-one, in-person help
@@ -92,7 +90,7 @@ Hands-on help with the setup steps families miss most often: installing the righ
 
 ## Skills demonstrated
 
-This capstone demonstrates IT support skills in a real family-support setting:
+This project demonstrates IT support skills in a real family-support setting:
 
 - Request intake, ticket documentation, and follow-up
 - Structured troubleshooting, prioritization, and escalation / referral
@@ -121,11 +119,10 @@ No build step or server is required.
 
 ## Project status
 
-Initial version. The website presents the project and its four covered platforms. Bilingual guides, the help desk ticket process, and pilot metrics are added as the capstone develops.
+Initial version. The website presents the project and its four covered platforms. Bilingual guides, the help desk ticket process, and pilot metrics are added as the project develops.
 
 ## Author
 
 **Marta Vivanco**
-IT Support Trainee at Per Scholas | Bilingual Customer Service | Operations
 
-Personal project: Digital Bridge — a bilingual technology help center for families, piloted in Central Texas.
+Personal project
