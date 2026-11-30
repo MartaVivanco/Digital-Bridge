@@ -2,7 +2,7 @@
 
 **Helping families navigate school technology**
 
-A bilingual technology help center for families, piloted in Central, Texas.
+A bilingual technology help center for families, piloted in Central Texas.
 
 Personal Project
 
