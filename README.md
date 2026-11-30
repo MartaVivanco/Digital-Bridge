@@ -128,4 +128,4 @@ Initial version. The website presents the project and its four covered platforms
 **Marta Vivanco**
 IT Support Trainee at Per Scholas | Bilingual Customer Service | Operations
 
-Capstone project: Digital Bridge — a bilingual technology help center for families, piloted in Smithville, Texas.
+Personal project: Digital Bridge — a bilingual technology help center for families, piloted in Central Texas.
